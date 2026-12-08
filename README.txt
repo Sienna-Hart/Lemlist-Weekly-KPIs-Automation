@@ -5,8 +5,7 @@ WHAT IT DOES
 Pulls last week's numbers for every RUNNING lemlist campaign and writes one
 Excel file in the same layout as "Nov 22-28 2026 Lemlist stats.xlsx":
 campaigns down the left, Sent / Open / Clicks / Bounces / Opt Outs / Replies
-across the top, and a Total row. It also saves a PNG picture of the table,
-so you can drop it straight into Slack for Courtney instead of screenshotting.
+across the top, and a Total row. 
 
 The columns are the counts from each campaign's Performance tab in lemlist:
   Sent = Delivered   Open = Opened   Clicks = Clicked
