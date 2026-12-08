@@ -1,0 +1,19 @@
+# Lemlist Weekly KPIs - settings
+# Lines starting with # are ignored.
+
+# Your lemlist API key (lemlist > Settings > Integrations > API). Same key as the dashboard.
+LEMLIST_API_KEY=PASTE_YOUR_KEY_HERE
+
+# Weeks run Sunday 00:00 to Saturday 23:59 in this time zone.
+TIMEZONE=America/Toronto
+
+# Where the Excel file goes. Leave blank for Desktop\Lemlist KPIs
+OUTPUT_FOLDER=
+
+# Optional: also copy the Excel file here (e.g. a synced OneDrive/SharePoint folder).
+SHARED_COPY=
+
+# Optional: extra lemlist folder IDs (cfo_...) to count as Pro or Academic,
+# if new folders are created later. Separate with commas.
+PRO_FOLDERS=
+ACA_FOLDERS=

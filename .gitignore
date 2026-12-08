@@ -1,0 +1,8 @@
+# Never upload the real API key
+config.txt
+config.txt.txt
+
+# Generated files
+*.xlsx
+*.png
+__pycache__/
